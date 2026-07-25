@@ -16,10 +16,6 @@ path all keep working.
 - GOG Galaxy is not installed / not running.
 - If you already tried a no-op stub library: the crash stops, but the game no
   longer sees your DLC.
-- If you already tried patching `SetRichPresence` to return immediately: the
-  crash stops, but the game hangs on the loading screen (see
-  [docs/ANALYSIS.md](docs/ANALYSIS.md) — the function tail-calls a completion
-  callback the loader waits for).
 
 ## Quick start
 
